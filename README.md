@@ -1,5 +1,3 @@
-Evaluación T2
-
 # Proyecto: Pipeline de Datos Masivos
 
 ## Objetivo
